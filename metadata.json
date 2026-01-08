@@ -1,0 +1,5 @@
+{
+  "name": "Copy of DirectorDeck",
+  "description": "一款面向导演和创作者的专业电影可视化工具。它能生成高保真的分镜脚本，分析参考素材，并借助Gemini 3 Pro辅助视觉叙事。",
+  "requestFramePermissions": []
+}
